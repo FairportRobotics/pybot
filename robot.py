@@ -1,4 +1,5 @@
 import magicbot
+import constants
 
 
 class MyRobot(magicbot.MagicRobot):
