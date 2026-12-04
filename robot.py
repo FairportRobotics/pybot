@@ -1,15 +1,12 @@
-
 import magicbot
-import wpilib
+
 
 class MyRobot(magicbot.MagicRobot):
-
     def createObjects(self):
-        '''Create motors and stuff here'''
-        pass
+        """Create motors and stuff here"""
 
     def teleopInit(self):
-        '''Called when teleop starts; optional'''
+        """Called when teleop starts; optional"""
 
     def teleopPeriodic(self):
         pass
