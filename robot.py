@@ -16,6 +16,3 @@ class MyRobot(magicbot.MagicRobot):
         self.left_follower.setInverted(True)
         # Setup the differential drive
         self.drive = wpilib.drive.DifferentialDrive(self.left_leader, self.right_leader)
-
-    def execute(self):
-        self.drive.arcadeDrive(self.speed, self.rotation)
