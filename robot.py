@@ -16,6 +16,14 @@ class MyRobot(magicbot.MagicRobot):
         self.left_follower.setInverted(True)
         # Setup the differential drive
         self.drive = wpilib.drive.DifferentialDrive(self.left_leader, self.right_leader)
+        self.controller = XboxController()
+        self.controller.port = constants.DRIVER_CONTROLLER_PORT
+
+    def teleopInit(self):
+        """Called when teleop is enabled"""
+
+    def teleopPeriodic(self):
+        """Called periodically during teleop"""
 
 
 # making class for xbox controller'
