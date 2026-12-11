@@ -33,6 +33,7 @@ class XboxController:
         Setup the Xbox controller.
         This method is called once when the robot is initialized.
         """
+        # list xbox controller inputs and shows when pressed
         self.this_controller = wpilib.XboxController(self.port)
         controller_buttons = [
             "A",
@@ -55,6 +56,7 @@ class XboxController:
 
     def execute(self) -> None:
         """
+        # if button is pressed
         Capture the current state of all buttons to track presses.
         This method should be called at the end of each control loop iteration.
         """
@@ -76,7 +78,7 @@ class XboxController:
         self.left_x = self._corrected_joystick_value(self.this_controller.getLeftX())
         self.right_y = self._corrected_joystick_value(self.this_controller.getRightY())
         self.right_x = self._corrected_joystick_value(self.this_controller.getRightX())
-
+        # tests if and when the buttons are pressed
     def a_button_pressed(self) -> bool:
         """
         Check if the A button is pressed.
@@ -329,7 +331,7 @@ class XboxController:
             self.button_was_pressed[button_name] = False
             return True
         return False
-
+        # corrects the joystick value to make it more accurate and responsive
     def _corrected_joystick_value(self, raw_value: float) -> float:
         """
         Apply deadband correction to a joystick value.
