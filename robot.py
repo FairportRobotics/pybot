@@ -17,6 +17,7 @@ class MyRobot(magicbot.MagicRobot):
         # Setup the differential drive
         self.drive = wpilib.drive.DifferentialDrive(self.left_leader, self.right_leader)
 
+
 # making class for xbox controller'
 class XboxController:
     port: int
@@ -79,6 +80,7 @@ class XboxController:
         self.right_y = self._corrected_joystick_value(self.this_controller.getRightY())
         self.right_x = self._corrected_joystick_value(self.this_controller.getRightX())
         # tests if and when the buttons are pressed
+
     def a_button_pressed(self) -> bool:
         """
         Check if the A button is pressed.
@@ -332,6 +334,7 @@ class XboxController:
             return True
         return False
         # corrects the joystick value to make it more accurate and responsive
+
     def _corrected_joystick_value(self, raw_value: float) -> float:
         """
         Apply deadband correction to a joystick value.
